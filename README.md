@@ -6,3 +6,6 @@ ziyauddin syed
 
 # student
 delta student
+
+# class
+primary
